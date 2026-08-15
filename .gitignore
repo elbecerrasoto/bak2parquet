@@ -1,0 +1,6 @@
+*.bak
+*.parquet
+*_history
+.env
+data/
+results/
